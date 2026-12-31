@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"business"},{"l":"business.entities"},{"l":"persistence.impl"},{"l":"persistence.interfaces"},{"l":"presentation"},{"l":"presentation.admin"},{"l":"presentation.auth"},{"l":"presentation.notification"},{"l":"presentation.shared"},{"l":"presentation.user"}];updateSearchResults();

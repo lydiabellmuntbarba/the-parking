@@ -1,0 +1,11 @@
+{
+  "dbHost": "localhost",
+  "dbPort": 3306,
+  "dbName": "parking_2",
+  "dbUser": "root",
+  "dbPassword": "",
+  "adminName": "admin",
+  "adminPassword": "admin123",
+  "vehicleEntryTime": 10,
+  "simulatedVehicleDelay": 3
+}

@@ -1,0 +1,10 @@
+business
+business.entities
+persistence.impl
+persistence.interfaces
+presentation
+presentation.admin
+presentation.auth
+presentation.notification
+presentation.shared
+presentation.user
